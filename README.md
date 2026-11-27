@@ -1,6 +1,6 @@
 # PlainsTrain
 
-![train](screenshot.jpg)
+![train](./screenshot.jpg)
 
 ## What
 PlainsTrain is a silly WoW: Forever addon that executes `/train` when you have reached maximum Plainsrunning stacks.
