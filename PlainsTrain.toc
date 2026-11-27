@@ -3,7 +3,7 @@
 ## Notes: A simple, silly addon for WoW: Forever that executes the `/train` emote when you reach maximum Plainsrunning stacks.
 ## Author: Kyoji
 ## Version: v1.0.0-HOOFINIT
-## SavedVariables PlainsTrainSettings
+## SavedVariables: PlainsTrainSettings
 ## IconTexture: Interface\AddOns\PlainsTrain\icon.tga
 
 PlainsTrain.lua
